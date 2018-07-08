@@ -8,6 +8,7 @@
 ## Notes
 
 ## Onsite Contests
+The 2018 ACM-ICPC China JiangSu Provincial Programming Contest (Bronze 107/195 with wanggann & Xienaoban)
 
 ## Online contsets
 
