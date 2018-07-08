@@ -1,1 +1,22 @@
-Welcome to the ACM wiki!
+## Strategy
+- 开始敲题之前需要至少两个人确定题意并讨论思路
+- 前期中断式地做签到题 签到结束之后不要互相打断做题进程
+- 上机之前如果等待 先把关键代码写在草稿纸上
+- WA之后立刻打印代码然后换人
+- 必要的时候换人重写一遍题目
+
+## Notes
+
+## Onsite Contests
+
+## Online contsets
+
+## Training
+[Codeforces Round #495 (Div. 2)](http://codeforces.com/contest/1004)
+
+## Todo List
+- 刷网络流题目
+- 学习特殊的DP: 单调队列 数位 状压 斜率优化
+- 图论零碎知识点
+- 线段树练习
+- 看具体数学
