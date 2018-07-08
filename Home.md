@@ -12,7 +12,7 @@
 ## Online contsets
 
 ## Training
-[Codeforces Round #495 (Div. 2)](http://codeforces.com/contest/1004)
+[Codeforces Round #495 (Div. 2)](https://github.com/thirtiseven/ACM/wiki/Codeforces-Round-%23495-(Div.-2))
 
 ## Todo List
 - 刷网络流题目
