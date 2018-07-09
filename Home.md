@@ -21,3 +21,6 @@ The 2018 ACM-ICPC China JiangSu Provincial Programming Contest (Bronze 107/195 w
 - 图论零碎知识点
 - 线段树练习
 - 看具体数学
+
+## Unsolved problems
+[codeforces1004F 单点修改 区间查询OR和>常数x的区间个数](http://codeforces.com/contest/1004/problem/F)
