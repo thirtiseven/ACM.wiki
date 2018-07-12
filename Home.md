@@ -14,8 +14,10 @@ The 2018 ACM-ICPC China JiangSu Provincial Programming Contest (Bronze 107/195 w
 
 ## Training
 [Codeforces Round #495 (Div. 2)](https://github.com/thirtiseven/ACM/wiki/Codeforces-Round-%23495-(Div.-2))
+[Codeforces ROund #490 (Div. 3)](https://github.com/thirtiseven/ACM/wiki/Codeforces-Round-%23490-(Div.-3))
 
 ## Todo List
+- 写个tarjan板子
 - 刷网络流题目
 - 学习特殊的DP: 单调队列 数位 状压 斜率优化
 - 图论零碎知识点
