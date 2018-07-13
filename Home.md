@@ -13,8 +13,8 @@ The 2018 ACM-ICPC China JiangSu Provincial Programming Contest (Bronze 107/195 w
 ## Online contsets
 
 ## Training
-[Codeforces Round #495 (Div. 2)](https://github.com/thirtiseven/ACM/wiki/Codeforces-Round-%23495-(Div.-2))
-[Codeforces ROund #490 (Div. 3)](https://github.com/thirtiseven/ACM/wiki/Codeforces-Round-%23490-(Div.-3))
+- [Codeforces Round #495 (Div. 2)](https://github.com/thirtiseven/ACM/wiki/Codeforces-Round-%23495-(Div.-2))
+- [Codeforces ROund #490 (Div. 3)](https://github.com/thirtiseven/ACM/wiki/Codeforces-Round-%23490-(Div.-3))
 
 ## Todo List
 - 写个tarjan板子
@@ -25,4 +25,4 @@ The 2018 ACM-ICPC China JiangSu Provincial Programming Contest (Bronze 107/195 w
 - 看具体数学
 
 ## Unsolved problems
-[codeforces1004F 单点修改 区间查询OR和>常数x的区间个数](http://codeforces.com/contest/1004/problem/F)
+- [codeforces1004F 单点修改 区间查询OR和>常数x的区间个数](http://codeforces.com/contest/1004/problem/F)
