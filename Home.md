@@ -16,6 +16,11 @@ The 2018 ACM-ICPC China JiangSu Provincial Programming Contest (Bronze 107/195 w
 ## Training
 - [Codeforces Round #495 (Div. 2)](https://github.com/thirtiseven/ACM/wiki/Codeforces-Round-%23495-(Div.-2))
 - [Codeforces Round #490 (Div. 3)](https://github.com/thirtiseven/ACM/wiki/Codeforces-Round-%23490-(Div.-3))
+- 2017-2018 ACM-ICPC Asia East Continent League Final (ECL-Final 2017)
+- Codeforces Round #484 (Div. 2)
+- 2017 ACM/ICPC Asia Regional Qingdao Online
+- http://codeforces.com/contest/909
+- http://codeforces.com/contest/988
 
 ## Todo List
 - 刷网络流题目
