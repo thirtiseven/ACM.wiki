@@ -8,8 +8,8 @@
 ## Notes
 
 ## Onsite Contests
-The 2018 ACM-ICPC China JiangSu Provincial Programming Contest (Bronze 107/195 with wanggann & Xienaoban)
-[The 2018 ACM ICPC China Shanghai Metropolitan Invitational Contest](https://github.com/thirtiseven/ACM/wiki/The-2018-ACM-ICPC-China-Shanghai-Metropolitan-Invitational-Contest) （Silver 29/134 with wanggann & \_Simon\_)
+- The 2018 ACM-ICPC China JiangSu Provincial Programming Contest (Bronze 107/195 with wanggann & Xienaoban)
+- [The 2018 ACM ICPC China Shanghai Metropolitan Invitational Contest](https://github.com/thirtiseven/ACM/wiki/The-2018-ACM-ICPC-China-Shanghai-Metropolitan-Invitational-Contest) （Silver 29/134 with wanggann & \_Simon\_)
 
 ## Online contsets
 
