@@ -9,6 +9,7 @@
 
 ## Onsite Contests
 The 2018 ACM-ICPC China JiangSu Provincial Programming Contest (Bronze 107/195 with wanggann & Xienaoban)
+[The 2018 ACM ICPC China Shanghai Metropolitan Invitational Contest](https://github.com/thirtiseven/ACM/wiki/The-2018-ACM-ICPC-China-Shanghai-Metropolitan-Invitational-Contest) （Silver 29/134 with wanggann & \_Simon\_)
 
 ## Online contsets
 
@@ -17,7 +18,6 @@ The 2018 ACM-ICPC China JiangSu Provincial Programming Contest (Bronze 107/195 w
 - [Codeforces Round #490 (Div. 3)](https://github.com/thirtiseven/ACM/wiki/Codeforces-Round-%23490-(Div.-3))
 
 ## Todo List
-- 写个tarjan板子
 - 刷网络流题目
 - 学习特殊的DP: 单调队列 数位 状压 斜率优化
 - 图论零碎知识点
