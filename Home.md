@@ -16,11 +16,13 @@
 ## Training
 - [Codeforces Round #495 (Div. 2)](https://github.com/thirtiseven/ACM/wiki/Codeforces-Round-%23495-(Div.-2))
 - [Codeforces Round #490 (Div. 3)](https://github.com/thirtiseven/ACM/wiki/Codeforces-Round-%23490-(Div.-3))
+- Codeforces Round #497 (Div. 2)
 - 2017-2018 ACM-ICPC Asia East Continent League Final (ECL-Final 2017)
 - Codeforces Round #484 (Div. 2)
 - 2017 ACM/ICPC Asia Regional Shenyang Online
 - Codeforces Round #455 (Div. 2)
 - Codeforces Round #486 (Div. 3)
+- Codeforces Round #481 (Div. 2)
 - 2014 ACM/ICPC Asia Regional Shanghai Online
 
 ## Todo List
