@@ -34,3 +34,4 @@
 
 ## Unsolved problems
 - [codeforces1004F 单点修改 区间查询OR和>常数x的区间个数](http://codeforces.com/contest/1004/problem/F)
+- [codeforces1008D 容斥，求立方体可以分割成多少种小立方体](http://codeforces.com/contest/1008/problem/D)
