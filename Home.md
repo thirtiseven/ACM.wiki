@@ -5,8 +5,6 @@
 - WA之后立刻打印代码然后换人
 - 必要的时候换人重写一遍题目
 
-## Notes
-
 ## Onsite Contests
 - The ACM-ICPC Asia Regional Contest Xi'an Site 2017 (Bronze 215/300? with wanggann & Lark)
 - The ACM-ICPC Asia Regional Contest Nanning Site 2017 (Honorable Mention with wanggann & Lark)
