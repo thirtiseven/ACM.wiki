@@ -10,7 +10,7 @@
 - The ACM-ICPC Asia Regional Contest Nanning Site 2017 (Honorable Mention with wanggann & Lark)
 - The 2018 ACM-ICPC China JiangSu Provincial Programming Contest (Bronze 107/195 with wanggann & Xienaoban)
 - [The 2018 ACM ICPC China Shanghai Metropolitan Invitational Contest](https://github.com/thirtiseven/ACM/wiki/The-2018-ACM-ICPC-China-Shanghai-Metropolitan-Invitational-Contest) （Silver 29/134 with wanggann & \_Simon\_)
-- [The ACM-ICPC Asia Regional Contest Nanjing Site 2018](https://github.com/thirtiseven/ACM/wiki/2018-ACM-ICPC-南京区域赛) (Honorable Mention with wanggann & Simon)
+- [The ACM-ICPC Asia Regional Contest Nanjing Site 2018](https://github.com/thirtiseven/ACM/wiki/2018-ACM-ICPC-Nanjing-Regional) (Honorable Mention with wanggann & Simon)
 
 ## Online contsets
 - 2018 CCPC online
